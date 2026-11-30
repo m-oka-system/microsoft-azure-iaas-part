@@ -60,6 +60,7 @@ module "vm" {
   vm = {
     vm01 = {
       name      = "vm01"
+      vm_size   = var.vm_size
       public_ip = true
     }
   }

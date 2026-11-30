@@ -21,3 +21,8 @@ variable "random_suffix" {
     error_message = "random_suffix に使えるのは英小文字と数字だけです。"
   }
 }
+
+variable "vm_size" {
+  type    = string
+  default = null
+}
